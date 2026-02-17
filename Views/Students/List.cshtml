@@ -1,0 +1,29 @@
+@model List<SchoolManagementSystem.Models.Student>
+
+<link rel="stylesheet" href="~/css/site.css" />
+
+
+<div class="table-container">
+    <h2>Registered Students</h2>
+    <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.StudentId</td>
+                    <td>@s.FirstName @s.LastName</td>
+                    <td>@s.Email</td>
+                    <td>@s.Phone</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

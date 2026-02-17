@@ -1,0 +1,51 @@
+<link rel="stylesheet" href="~/css/site.css" />
+
+<div class="form-container">
+    <h2>Student Registration</h2>
+
+    <form id="registrationForm" method="post">
+        <div class="form-grid">
+            <label>First Name :</label>
+            <input name="FirstName" placeholder="First Name" />
+            <label>Last Name :</label>
+            <input name="LastName" placeholder="Last Name" />
+            <label>Age :</label>
+            <input name="Age" placeholder="Age" />
+            <label>DOB :</label>
+            <input name="DOB" type="date" />
+            <label>Gender : </label>
+            <input name="Gender" placeholder="Gender" />
+            <label>Email : </label>
+            <input name="Email" placeholder="Email" />
+            <label>Phone : </label>
+            <input name="Phone" placeholder="Phone" />
+            <label>Username : </label>
+            <input name="Username" placeholder="Username" />
+            <label>Password :</label>
+            <input name="Password" type="password" placeholder="Password" />
+        </div>
+
+        <div class="qualifications-section">
+            <h4>Qualifications</h4>
+            <table id="qualificationTable">
+                <tr>
+                    <td><input name="Qualifications[0].CourseName" placeholder="Course" /></td>
+                    <td><input name="Qualifications[0].YearOfPassing" placeholder="Year" /></td>
+                    <td><input name="Qualifications[0].Percentage" placeholder="Percentage" /></td>
+                    <td><input name="Qualifications[0].University" placeholder="University" /></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="btn-group">
+            <button type="button" id="addQualification" class="btn btn-add">Add</button>
+            <button type="submit" class="btn btn-submit">Submit</button>
+        </div>
+    </form>
+</div>
+
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+<script src="~/js/registration.js"></script>
+
